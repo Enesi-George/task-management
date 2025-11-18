@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Task Management Application
 
 A Laravel application for managing tasks within projects. Each task belongs to a project, has a name and a priority, and tasks can be rearranged on the browser page using drag and drop.
@@ -72,7 +71,3 @@ Everything runs inside Docker containers. Just make sure Docker is installed and
   docker-compose down -v
   ```
 this will remove the mysql data volume and reset the database.
-=======
-# task-management
-developed a self docker containerized fullstack web development
->>>>>>> b51cb60c228ee6d77dda8edda70b486f954c85ee
